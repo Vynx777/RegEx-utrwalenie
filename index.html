@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>RegEx</title>
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <form id="form">
+        <p>
+            <label>Hasło:</label><br>
+            <input type="password" id="haslo" placeholder="Wpisz hasło">
+        </p>
+        <p>
+            <label>Telefon:</label><br>
+            <input type="text" id="telefon" placeholder="Wpisz numer">
+        </p>
+        <p>
+            <label>Napisz coś (słowo 'regex' będzie zakryte):</label><br>
+            <textarea id="opis" rows="3" cols="30"></textarea>
+        </p>
+        <p>
+            <label>Wklej log systemowy:</label><br>
+            <input type="text" id="log" placeholder="Np. ERROR [2023-10-12]..." style="width: 250px;">
+        </p>
+        <button type="button" onclick="sprawdzDane()">Sprawdź</button>
+    </form>
+
+    <h3>Wyniki:</h3>
+    <div id="wyniki"></div>
+</body>
+</html>
